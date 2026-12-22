@@ -1,0 +1,22 @@
+[
+  {
+    "orders": 5,
+    "model_rows": 55,
+    "mean_abs_error": 1.2396
+  },
+  {
+    "orders": 20,
+    "model_rows": 220,
+    "mean_abs_error": 0.7615
+  },
+  {
+    "orders": 80,
+    "model_rows": 880,
+    "mean_abs_error": 0.3197
+  },
+  {
+    "orders": 200,
+    "model_rows": 2200,
+    "mean_abs_error": 0.2257
+  }
+]
